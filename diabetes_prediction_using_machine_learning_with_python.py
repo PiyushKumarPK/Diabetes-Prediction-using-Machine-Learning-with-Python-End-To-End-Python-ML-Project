@@ -9,7 +9,7 @@ Original file is located at
 **Importing the Dependencies**
 """
 
-import numpy as np
+import numpy as nps
 import pandas as pd
 from sklearn.preprocessing import StandardScaler
 from sklearn.model_selection import train_test_split
