@@ -218,3 +218,6 @@ if (prediction[0] == 0):
   print('The person is non-diabetic')
 else:
   print('The person is diabetic')
+
+
+#  i have make changes
