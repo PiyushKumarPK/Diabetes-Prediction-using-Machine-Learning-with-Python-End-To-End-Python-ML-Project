@@ -220,4 +220,3 @@ else:
   print('The person is diabetic')
 
 
-#  i have make changes
